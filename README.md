@@ -35,7 +35,7 @@ Introduces the platform and provides access to the main travel discovery feature
 ### 02. Eco-Discovery Hub
 Allows travellers to explore and filter available eco-tourism experiences.
 
-![Eco Discovery Hub](Eco-Discovery Hub.png)
+![Eco Discovery Hub](Eco-Discovery-Hub.png)
 
 ### 03. Experience Details
 Displays experience information, photographs, sustainability details, and provider information.
