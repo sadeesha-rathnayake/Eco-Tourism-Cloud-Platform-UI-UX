@@ -35,32 +35,32 @@ Introduces the platform and provides access to the main travel discovery feature
 ### 02. Eco-Discovery Hub
 Allows travellers to explore and filter available eco-tourism experiences.
 
-![Eco Discovery Hub](screenshots/02-eco-discovery-hub.png)
+![Eco Discovery Hub](Eco-Discovery-Hub.png)
 
 ### 03. Experience Details
 Displays experience information, photographs, sustainability details, and provider information.
 
-![Experience Details](screenshots/03-experience-details.png)
+![Experience Details](Wxperience-Details.png)
 
 ### 04. Booking Page
 Presents traveller information fields and a booking summary.
 
-![Booking Page](screenshots/04-booking-page.png)
+![Booking Page](Booking-Page.png)
 
 ### 05. Booking Confirmation
 Provides a confirmation-style interface with relevant booking information.
 
-![Booking Confirmation](screenshots/05-booking-confirmation.png)
+![Booking Confirmation](Booking-Confirmation.png)
 
 ### 06. Eco-Journeys
 Organises upcoming journeys and saved experiences in one interface.
 
-![Eco Journeys](screenshots/06-eco-journeys.png)
+![Eco Journeys](Eco-Journeys.png)
 
 ### 07. ETCP Voyager
 Provides a visual journey-planning interface with route and location information.
 
-![ETCP Voyager](screenshots/07-etcp-voyager.png)
+![ETCP Voyager](ETCP-Voyager.png)
 
 ## Figma Prototype
 
