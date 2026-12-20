@@ -30,7 +30,7 @@ The UI/UX prototype was created using Figma through an iterative design process,
 ### 01. Homepage
 Introduces the platform and provides access to the main travel discovery features.
 
-![Homepage](screenshots/01-homepage.png)
+![Homepage](Homepage.png)
 
 ### 02. Eco-Discovery Hub
 Allows travellers to explore and filter available eco-tourism experiences.
